@@ -1,15 +1,18 @@
-
 ---
 layout: default
 title: Home
 ---
 
-<section class="hero">
+<section class="hero" id="home">
   <p class="eyebrow">CLOUD INFRASTRUCTURE · CYBERSECURITY · AUTOMATION</p>
 
   <h1>Building secure and reliable cloud infrastructure.</h1>
 
-  <p>I'm Lonnie Benniefield, an IT professional with experience in enterprise support, identity management, and cloud technologies. I'm focused on developing my skills in cloud security and infrastructure engineering.</p>
+  <p>
+    I'm Lonnie Benniefield, an IT professional with experience in enterprise
+    support, identity management, and cloud technologies. I'm focused on
+    developing my skills in cloud security and infrastructure engineering.
+  </p>
 
   <p>
     <a href="#projects">View My Projects</a> ·
@@ -51,7 +54,6 @@ My goal is to build secure, scalable cloud environments and develop deeper exper
 - CompTIA Security+
 - AWS Certified Cloud Practitioner
 - CompTIA A+
-- Microsoft Certified: Azure Administrator Associate
 
 ## Technical Skills
 
@@ -59,7 +61,7 @@ My goal is to build secure, scalable cloud environments and develop deeper exper
 |---|---|
 | Cloud | AWS, Microsoft Azure |
 | Infrastructure as Code | Terraform, HCL |
-| Identity & Access | Active Directory, Entra ID, IAM |
+| Identity & Access | Active Directory, Microsoft Entra ID, AWS IAM |
 | Security & Monitoring | Splunk, Security+, CySA+ |
 | Systems | Windows Server, Linux, Ubuntu |
 | Automation | PowerShell, Python, Bash |
