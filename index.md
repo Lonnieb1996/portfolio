@@ -1,3 +1,4 @@
+
 ---
 layout: default
 title: Home
@@ -6,20 +7,23 @@ title: Home
 <section class="hero">
   <p class="eyebrow">CLOUD INFRASTRUCTURE · CYBERSECURITY · AUTOMATION</p>
 
-  # Building secure and reliable cloud infrastructure.
+  <h1>Building secure and reliable cloud infrastructure.</h1>
 
-  I'm Lonnie Benniefield, an IT professional with experience in enterprise support, identity management, and cloud technologies. I'm focused on developing my skills in cloud security and infrastructure engineering.
+  <p>I'm Lonnie Benniefield, an IT professional with experience in enterprise support, identity management, and cloud technologies. I'm focused on developing my skills in cloud security and infrastructure engineering.</p>
 
-  [View My Projects](#projects) · [Connect on LinkedIn](https://www.linkedin.com/in/lonnie-benniefield/)
+  <p>
+    <a href="#projects">View My Projects</a> ·
+    <a href="https://www.linkedin.com/in/lonnie-benniefield/">Connect on LinkedIn</a>
+  </p>
 </section>
 
-## About Me {#about}
+## About Me
 
 I bring hands-on experience supporting enterprise technology environments, troubleshooting identity and access issues, and administering endpoints. I continue to expand that foundation through practical projects involving AWS, Azure, Terraform, Linux, and automation.
 
 My goal is to build secure, scalable cloud environments and develop deeper expertise in cloud security engineering.
 
-## Experience {#experience}
+## Experience
 
 ### Service Desk Analyst — Children's Healthcare of Atlanta
 
@@ -40,7 +44,7 @@ My goal is to build secure, scalable cloud environments and develop deeper exper
 - Assisted with endpoint administration and Intune device management.
 - Performed BitLocker recovery using the Azure portal.
 
-## Certifications {#certifications}
+## Certifications
 
 - HashiCorp Certified: Terraform Associate (004)
 - CompTIA CySA+
@@ -61,7 +65,7 @@ My goal is to build secure, scalable cloud environments and develop deeper exper
 | Automation | PowerShell, Python, Bash |
 | DevOps | Git, GitHub, Docker |
 
-## Projects {#projects}
+## Projects
 
 ### AWS Cloud Infrastructure
 
@@ -87,7 +91,7 @@ My goal is to build secure, scalable cloud environments and develop deeper exper
 - Deployed the container to an AWS EC2 environment.
 - Practiced container management and deployment workflows.
 
-## Contact {#contact}
+## Contact
 
 - **Email:** [lonnieb1996@gmail.com](mailto:lonnieb1996@gmail.com)
 - **GitHub:** [github.com/Lonnieb1996](https://github.com/Lonnieb1996)
