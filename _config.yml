@@ -1,3 +1,8 @@
 title: Lonnie Benniefield
-description: Cloud & IT Portfolio
+description: Cloud Infrastructure, Cybersecurity, and IT Portfolio
+
+url: "https://lonnieb1996.github.io"
+baseurl: "/portfolio"
+
 theme: minima
+markdown: kramdown
