@@ -56,67 +56,85 @@ _October 2021 – October 2022_
 - Diagnosed connectivity, application, and physical hardware issues while maintaining detailed incident logs
 
 <section id="certifications" class="certifications">
-  <h2>Certifications</h2>
-
-  <p class="certifications-intro">
-    Industry-recognized credentials in cloud infrastructure, cybersecurity,
-    and IT support.
-  </p>
+  <div class="section-heading">
+    <p class="eyebrow">PROFESSIONAL DEVELOPMENT</p>
+    <h2>Certifications</h2>
+    <p>Industry-recognized credentials across cloud infrastructure, cybersecurity, and IT.</p>
+  </div>
 
   <div class="certification-grid">
 
-    <div class="certification-card">
-      <div
-        data-iframe-width="150"
-        data-iframe-height="270"
-        data-share-badge-id="57052813-7ba1-4a67-b351-31ec304ea6f3"
-        data-share-badge-host="https://www.credly.com">
+    <a class="certification-card"
+       href="https://www.credly.com/badges/57052813-7ba1-4a67-b351-31ec304ea6f3/public_url"
+       target="_blank" rel="noopener noreferrer">
+      <div class="badge-image">
+        <img src="{{ '/assets/badges/hashicorp-certified-terraform-associate-004.png' | relative_url }}"
+             alt="HashiCorp Terraform Associate 004 badge">
       </div>
-    </div>
+      <div class="badge-details">
+        <h3>Terraform Associate (004)</h3>
+        <p>HashiCorp</p>
+        <span>Verify credential ↗</span>
+      </div>
+    </a>
 
-    <div class="certification-card">
-      <div
-        data-iframe-width="150"
-        data-iframe-height="270"
-        data-share-badge-id="38d1d7a6-85c5-4dac-a58d-46714ec299bc"
-        data-share-badge-host="https://www.credly.com">
+    <a class="certification-card"
+       href="https://www.credly.com/badges/26674706-b875-4bc1-bbe8-1cb9c5139a9c/public_url"
+       target="_blank" rel="noopener noreferrer">
+      <div class="badge-image">
+        <img src="{{ '/assets/badges/aws-certified-cloud-practitioner.png' | relative_url }}"
+             alt="AWS Certified Cloud Practitioner badge">
       </div>
-    </div>
+      <div class="badge-details">
+        <h3>AWS Certified Cloud Practitioner</h3>
+        <p>Amazon Web Services</p>
+        <span>Verify credential ↗</span>
+      </div>
+    </a>
 
-    <div class="certification-card">
-      <div
-        data-iframe-width="150"
-        data-iframe-height="270"
-        data-share-badge-id="26674706-b875-4bc1-bbe8-1cb9c5139a9c"
-        data-share-badge-host="https://www.credly.com">
+    <a class="certification-card"
+       href="https://www.credly.com/badges/88a69d4a-4736-4103-9435-1a55d3f96e76/public_url"
+       target="_blank" rel="noopener noreferrer">
+      <div class="badge-image">
+        <img src="{{ '/assets/badges/comptia-a-ce-certification.1.png' | relative_url }}"
+             alt="CompTIA A+ badge">
       </div>
-    </div>
+      <div class="badge-details">
+        <h3>CompTIA A+</h3>
+        <p>CompTIA</p>
+        <span>Verify credential ↗</span>
+      </div>
+    </a>
 
-    <div class="certification-card">
-      <div
-        data-iframe-width="150"
-        data-iframe-height="270"
-        data-share-badge-id="eb14791e-d9c7-42e5-abce-f6c5019a47f7"
-        data-share-badge-host="https://www.credly.com">
+    <a class="certification-card"
+       href="https://www.credly.com/badges/38d1d7a6-85c5-4dac-a58d-46714ec299bc/public_url"
+       target="_blank" rel="noopener noreferrer">
+      <div class="badge-image">
+        <img src="{{ '/assets/badges/comptia-cysa-ce-certification.png' | relative_url }}"
+             alt="CompTIA CySA+ badge">
       </div>
-    </div>
+      <div class="badge-details">
+        <h3>CompTIA CySA+</h3>
+        <p>CompTIA</p>
+        <span>Verify credential ↗</span>
+      </div>
+    </a>
 
-    <div class="certification-card">
-      <div
-        data-iframe-width="150"
-        data-iframe-height="270"
-        data-share-badge-id="88a69d4a-4736-4103-9435-1a55d3f96e76"
-        data-share-badge-host="https://www.credly.com">
+    <a class="certification-card"
+       href="https://www.credly.com/badges/eb14791e-d9c7-42e5-abce-f6c5019a47f7/public_url"
+       target="_blank" rel="noopener noreferrer">
+      <div class="badge-image">
+        <img src="{{ '/assets/badges/comptia-security-ce-certification.png' | relative_url }}"
+             alt="CompTIA Security+ badge">
       </div>
-    </div>
+      <div class="badge-details">
+        <h3>CompTIA Security+</h3>
+        <p>CompTIA</p>
+        <span>Verify credential ↗</span>
+      </div>
+    </a>
 
   </div>
-
-  <script
-    type="text/javascript"
-    async
-    src="https://cdn.credly.com/assets/utilities/embed.js">
-  </script>
 </section>
 
 ## Technical Skills
