@@ -59,7 +59,6 @@ _October 2021 – October 2022_
   <div class="section-heading">
     <p class="eyebrow">PROFESSIONAL DEVELOPMENT</p>
     <h2>Certifications</h2>
-    <p>Industry-recognized credentials across cloud infrastructure, cybersecurity, and IT.</p>
   </div>
 
   <div class="certification-grid">
