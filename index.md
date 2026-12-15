@@ -148,31 +148,124 @@ _October 2021 – October 2022_
 | Automation             | PowerShell, Python, Bash                      |
 | DevOps                 | Git, GitHub, Docker                           |
 
-## Projects
+<section id="projects" class="projects">
+  <div class="section-heading">
+    <p class="eyebrow">HANDS-ON EXPERIENCE</p>
+    <h2>Featured Projects</h2>
+    <p>
+      Practical labs and cloud infrastructure projects focused on
+      automation, identity management, and security monitoring.
+    </p>
+  </div>
 
-### AWS Cloud Infrastructure
+  <div class="project-grid">
 
-- Provisioned cloud infrastructure using Terraform.
-- Deployed and configured EC2-based web hosting.
-- Explored AWS networking, security groups, and cloud resource management.
+    <a class="project-card" href="https://github.com/Lonnieb1996/aws-cloud-project" target="_blank" rel="noopener noreferrer">
+      <div class="project-top">
+        <span class="project-category">AWS · CLOUD INFRASTRUCTURE</span>
+        <span class="project-arrow">↗</span>
+      </div>
+      <h3>AWS Cloud Infrastructure</h3>
+      <p>
+        Deployed a web server on Amazon EC2 and configured Apache,
+        security groups, and Amazon S3 for static content hosting.
+      </p>
+      <div class="project-tags">
+        <span>AWS</span>
+        <span>EC2</span>
+        <span>S3</span>
+        <span>Amazon Linux</span>
+        <span>Apache</span>
+      </div>
+      <span class="project-link">View Repository ↗</span>
+    </a>
 
-### Azure Active Directory Lab
+    <a class="project-card" href="https://github.com/Lonnieb1996/terraform-azure-101-labs" target="_blank" rel="noopener noreferrer">
+      <div class="project-top">
+        <span class="project-category">AZURE · INFRASTRUCTURE AS CODE</span>
+        <span class="project-arrow">↗</span>
+      </div>
+      <h3>Terraform on Azure 101</h3>
+      <p>
+        Built a collection of hands-on Terraform labs covering
+        Azure networking, Key Vault, monitoring, Linux compute,
+        Entra ID, and role-based access control.
+      </p>
+      <div class="project-tags">
+        <span>Terraform</span>
+        <span>Azure</span>
+        <span>HCL</span>
+        <span>Entra ID</span>
+        <span>Azure RBAC</span>
+      </div>
+      <span class="project-link">View Repository ↗</span>
+    </a>
 
-- Deployed Windows Server 2022 in Azure.
-- Configured Active Directory Domain Services and DNS.
-- Created organizational units for IT, HR, and Finance.
+    <a class="project-card" href="https://github.com/Lonnieb1996/azure-terraform-lab" target="_blank" rel="noopener noreferrer">
+      <div class="project-top">
+        <span class="project-category">AZURE · CLOUD AUTOMATION</span>
+        <span class="project-arrow">↗</span>
+      </div>
+      <h3>Azure Infrastructure Deployment</h3>
+      <p>
+        Provisioned Azure resources using Terraform, including
+        virtual networking, security controls, and a Windows
+        Server 2022 virtual machine.
+      </p>
+      <div class="project-tags">
+        <span>Terraform</span>
+        <span>Azure</span>
+        <span>Azure CLI</span>
+        <span>Windows Server</span>
+        <span>IaC</span>
+      </div>
+      <span class="project-link">View Repository ↗</span>
+    </a>
 
-### Terraform Azure Labs
+    <a class="project-card" href="https://github.com/Lonnieb1996/active-directory-lab" target="_blank" rel="noopener noreferrer">
+      <div class="project-top">
+        <span class="project-category">IDENTITY · SYSTEMS ADMINISTRATION</span>
+        <span class="project-arrow">↗</span>
+      </div>
+      <h3>Active Directory Lab</h3>
+      <p>
+        Built a Windows Server 2022 domain environment in Azure.
+        Configured Active Directory Domain Services, DNS,
+        organizational units, users, groups, and Group Policy.
+      </p>
+      <div class="project-tags">
+        <span>Active Directory</span>
+        <span>Windows Server 2022</span>
+        <span>DNS</span>
+        <span>Group Policy</span>
+        <span>Azure</span>
+      </div>
+      <span class="project-link">View Repository ↗</span>
+    </a>
 
-- Built reusable infrastructure configurations using HCL.
-- Provisioned Azure networking and virtual machine resources.
-- Practiced Terraform planning, deployment, and resource management.
+    <a class="project-card" href="https://github.com/Lonnieb1996/splunk-security-lab" target="_blank" rel="noopener noreferrer">
+      <div class="project-top">
+        <span class="project-category">CYBERSECURITY · SIEM</span>
+        <span class="project-arrow">↗</span>
+      </div>
+      <h3>Splunk Security Monitoring Lab</h3>
+      <p>
+        Deployed Splunk on AWS EC2 and analyzed log data to
+        simulate and detect brute-force login attempts using
+        search queries and detection logic.
+      </p>
+      <div class="project-tags">
+        <span>Splunk</span>
+        <span>AWS EC2</span>
+        <span>SIEM</span>
+        <span>SPL</span>
+        <span>Log Analysis</span>
+      </div>
+      <span class="project-link">View Repository ↗</span>
+    </a>
 
-### Docker Web Application
-
-- Built a Dockerized static web application using Nginx.
-- Deployed the container to an AWS EC2 environment.
-- Practiced container management and deployment workflows.
+  </div>
+</section>
 
 ## Contact
 
