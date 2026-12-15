@@ -112,3 +112,42 @@ p, li {
     padding: 2rem 1.2rem;
   }
 }
+
+.certifications {
+  margin-top: 3rem;
+}
+
+.certifications-intro {
+  margin-bottom: 1.5rem;
+}
+
+.certification-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 1.5rem;
+  align-items: start;
+  margin-top: 2rem;
+}
+
+.certification-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 0;
+  padding: 1rem 0.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.certification-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+}
+
+@media (max-width: 500px) {
+  .certification-grid {
+    grid-template-columns: 1fr;
+  }
+}

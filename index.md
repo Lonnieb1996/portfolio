@@ -28,44 +28,108 @@ My goal is to build secure, scalable cloud environments and develop deeper exper
 
 ## Experience
 
-### Service Desk Analyst — Children's Healthcare of Atlanta
+### Solution Center Technician — Children's Healthcare of Atlanta
 
-*August 2024 – Present*
+_August 2024 – Present_
 
-- Support enterprise healthcare technology and clinical applications.
-- Troubleshoot identity, access, endpoint, and connectivity issues.
-- Investigate Active Directory account lockouts using Splunk.
-- Support Microsoft Intune, MECM, Citrix, and Cisco Secure Client.
-- Manage incidents and prioritize escalations in a high-availability environment.
+- Managed 30-40 support tickets in ServiceNow, escalating or resolving incidents as needed.
+- Provided Tier 1 and Tier 2 IT support for roughly 15,000 hospital end-users, resolving 60% of issues across hardware, software, and connectivity on first contact.
+- Supported clinical and electronic health record (EHR) applications, ensuring seamless access for physicians, nurses, and allied health staff.
+- Performed account unlocks, password resets, and updated group membership within Active Directory
+- Diagnosed TCP/IP, DNS, and VPN connectivity issues to maintain continuous end-user access.
+- Implemented remote desktop tools to diagnose and fix software glitches, driver errors, and network login problems with minimal disruption to
+  patient care workflows
 
 ### Technical Support Analyst — Fulton County Schools
 
-*October 2022 – August 2024*
+_October 2022 – August 2024_
 
-- Supported approximately 1,500 users across multiple school locations.
-- Managed Active Directory accounts and password issues.
-- Assisted with endpoint administration and Intune device management.
-- Performed BitLocker recovery using the Azure portal.
+- Delivered fast-paced hardware, software, operating system, and network support for 1,000+ end users under defined SLAs.
+- Managed user accounts, groups and passwords across Active Directory and Microsoft Intune.
+- Deployed workstations, Apple devices, and peripherals while assisting with system imaging, MFA rollouts, and software updates.
 
-## Certifications
+### Technical Support Technician - Forsyth County Schools
 
-- HashiCorp Certified: Terraform Associate (004)
-- CompTIA CySA+
-- CompTIA Security+
-- AWS Certified Cloud Practitioner
-- CompTIA A+
+_October 2021 – October 2022_
+
+- Managed physical inventory auditing, deployment, hardware repair, and maintenance for laptops, desktops, and printers across three campus sites (1,500 users).
+- Diagnosed connectivity, application, and physical hardware issues while maintaining detailed incident logs
+
+<section id="certifications" class="certifications">
+  <h2>Certifications</h2>
+
+  <p class="certifications-intro">
+    Industry-recognized credentials in cloud infrastructure, cybersecurity,
+    and IT support.
+  </p>
+
+  <div class="certification-grid">
+
+    <div class="certification-card">
+      <div
+        data-iframe-width="150"
+        data-iframe-height="270"
+        data-share-badge-id="57052813-7ba1-4a67-b351-31ec304ea6f3"
+        data-share-badge-host="https://www.credly.com">
+      </div>
+    </div>
+
+    <div class="certification-card">
+      <div
+        data-iframe-width="150"
+        data-iframe-height="270"
+        data-share-badge-id="38d1d7a6-85c5-4dac-a58d-46714ec299bc"
+        data-share-badge-host="https://www.credly.com">
+      </div>
+    </div>
+
+    <div class="certification-card">
+      <div
+        data-iframe-width="150"
+        data-iframe-height="270"
+        data-share-badge-id="26674706-b875-4bc1-bbe8-1cb9c5139a9c"
+        data-share-badge-host="https://www.credly.com">
+      </div>
+    </div>
+
+    <div class="certification-card">
+      <div
+        data-iframe-width="150"
+        data-iframe-height="270"
+        data-share-badge-id="eb14791e-d9c7-42e5-abce-f6c5019a47f7"
+        data-share-badge-host="https://www.credly.com">
+      </div>
+    </div>
+
+    <div class="certification-card">
+      <div
+        data-iframe-width="150"
+        data-iframe-height="270"
+        data-share-badge-id="88a69d4a-4736-4103-9435-1a55d3f96e76"
+        data-share-badge-host="https://www.credly.com">
+      </div>
+    </div>
+
+  </div>
+
+  <script
+    type="text/javascript"
+    async
+    src="https://cdn.credly.com/assets/utilities/embed.js">
+  </script>
+</section>
 
 ## Technical Skills
 
-| Category | Technologies |
-|---|---|
-| Cloud | AWS, Microsoft Azure |
-| Infrastructure as Code | Terraform, HCL |
-| Identity & Access | Active Directory, Microsoft Entra ID, AWS IAM |
-| Security & Monitoring | Splunk, Security+, CySA+ |
-| Systems | Windows Server, Linux, Ubuntu |
-| Automation | PowerShell, Python, Bash |
-| DevOps | Git, GitHub, Docker |
+| Category               | Technologies                                  |
+| :--------------------- | :-------------------------------------------- |
+| Cloud                  | AWS, Microsoft Azure                          |
+| Infrastructure as Code | Terraform, HCL                                |
+| Identity & Access      | Active Directory, Microsoft Entra ID, AWS IAM |
+| Security & Monitoring  | Splunk, Security+, CySA+                      |
+| Systems                | Windows Server, Linux, Ubuntu                 |
+| Automation             | PowerShell, Python, Bash                      |
+| DevOps                 | Git, GitHub, Docker                           |
 
 ## Projects
 
