@@ -3,7 +3,8 @@ layout: default
 title: Home
 ---
 
-<section class="hero" id="home">
+<section class="hero hero-with-image" id="home">
+<div class="hero-content">
   <p class="eyebrow">CLOUD INFRASTRUCTURE · CYBERSECURITY · AUTOMATION</p>
 
   <h1>Building secure and reliable cloud infrastructure.</h1>
@@ -18,6 +19,13 @@ title: Home
     <a href="#projects">View My Projects</a> ·
     <a href="https://www.linkedin.com/in/lonnie-benniefield/">Connect on LinkedIn</a>
   </p>
+  </div>
+
+  <div class="hero image">
+    <img
+      src="{{ '/assets/profile/profile.png' | relative_url}}"
+      alt="Portait of Lonnie Benniefield">
+  </div>
 </section>
 
 ## About Me
@@ -132,6 +140,24 @@ _October 2021 – October 2022_
         <span>Verify credential ↗</span>
       </div>
     </a>
+
+<a class="certification-card"
+   href="https://www.credly.com/badges/433d9e2e-73e8-4a33-b459-44989ed0400a/public_url"
+   target="_blank"
+   rel="noopener noreferrer">
+
+  <div class="badge-image">
+    <img
+      src="{{ '/assets/badges/microsoft-certified-azure-administrator-associate.png' | relative_url }}"
+      alt="Microsoft Certified Azure Administrator Associate badge">
+  </div>
+
+  <div class="badge-details">
+    <h3>Azure Administrator Associate</h3>
+    <p>Microsoft</p>
+    <span>Verify credential ↗</span>
+  </div>
+</a>
 
   </div>
 </section>
