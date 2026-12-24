@@ -64,7 +64,7 @@ _October 2021 – October 2022_
   <div class="certification-grid">
 
     <a class="certification-card"
-       href="https://www.credly.com/badges/38d1d7a6-85c5-4dac-a58d-46714ec299bc/public_url?utm_source=chatgpt.com"
+       href="https://www.credly.com/badges/38d1d7a6-85c5-4dac-a58d-46714ec299bc/public_url"
        target="_blank" rel="noopener noreferrer">
       <div class="badge-image">
         <img src="{{ '/assets/badges/hashicorp-certified-terraform-associate-004.png' | relative_url }}"
@@ -78,7 +78,7 @@ _October 2021 – October 2022_
     </a>
 
     <a class="certification-card"
-       href="https://www.credly.com/badges/57052813-7ba1-4a67-b351-31ec304ea6f3/public_url?utm_source=chatgpt.com"
+       href="https://www.credly.com/badges/57052813-7ba1-4a67-b351-31ec304ea6f3/public_url"
        target="_blank" rel="noopener noreferrer">
       <div class="badge-image">
         <img src="{{ '/assets/badges/aws-certified-cloud-practitioner.png' | relative_url }}"
@@ -92,7 +92,7 @@ _October 2021 – October 2022_
     </a>
 
     <a class="certification-card"
-       href="https://www.credly.com/badges/26674706-b875-4bc1-bbe8-1cb9c5139a9c/public_url?utm_source=chatgpt.com"
+       href="https://www.credly.com/badges/26674706-b875-4bc1-bbe8-1cb9c5139a9c/public_url"
        target="_blank" rel="noopener noreferrer">
       <div class="badge-image">
         <img src="{{ '/assets/badges/comptia-a-ce-certification.1.png' | relative_url }}"
@@ -106,7 +106,7 @@ _October 2021 – October 2022_
     </a>
 
     <a class="certification-card"
-       href="https://www.credly.com/badges/eb14791e-d9c7-42e5-abce-f6c5019a47f7/public_url?utm_source=chatgpt.com"
+       href="https://www.credly.com/badges/eb14791e-d9c7-42e5-abce-f6c5019a47f7/public_url"
        target="_blank" rel="noopener noreferrer">
       <div class="badge-image">
         <img src="{{ '/assets/badges/comptia-cysa-ce-certification.png' | relative_url }}"
@@ -120,7 +120,7 @@ _October 2021 – October 2022_
     </a>
 
     <a class="certification-card"
-       href="https://www.credly.com/badges/88a69d4a-4736-4103-9435-1a55d3f96e76/public_url?utm_source=chatgpt.com"
+       href="https://www.credly.com/badges/88a69d4a-4736-4103-9435-1a55d3f96e76/public_url"
        target="_blank" rel="noopener noreferrer">
       <div class="badge-image">
         <img src="{{ '/assets/badges/comptia-security-ce-certification.png' | relative_url }}"
