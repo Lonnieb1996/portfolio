@@ -21,7 +21,7 @@ title: Home
   </p>
   </div>
 
-  <div class="hero image">
+  <div class="hero-image">
     <img
       src="{{ '/assets/profile/profile.png' | relative_url}}"
       alt="Portait of Lonnie Benniefield">
